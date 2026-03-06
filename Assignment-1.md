@@ -24,16 +24,7 @@ They allow developers to:
 Each file acts as a module. 
 
   '''project
-│
-├── math.js
-└── app.js'''
 
-
-
-     |project
-│
-├── math.js
-└── app.js
   
 
 
