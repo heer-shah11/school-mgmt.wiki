@@ -1,4 +1,4 @@
-Assignment1: write a tutorial on ES modules and how it is connected with vit framework.
+Assignment1: Write a tutorial on ES modules and how it is connected with vit framework.
 
 **1) Introduction: **
 
