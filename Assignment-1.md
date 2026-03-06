@@ -30,7 +30,10 @@ Each file acts as a module.
 
 
 
-     |
+     |project
+│
+├── math.js
+└── app.js
   
 
 
