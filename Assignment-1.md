@@ -22,7 +22,10 @@ They allow developers to:
   * Make large applications easier to manage
 
 example: 
-  `//creating file named math.js`
+  ``//creating file named math.js``
+
+***
+
 ``export function add(a, b) {
   return a + b;
 }``
