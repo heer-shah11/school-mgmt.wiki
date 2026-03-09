@@ -67,8 +67,23 @@ Importing default export:
 import greet from './greet.js';
 
 ```
+4) How does ES modules work?
 
-4) Why ES modules are important?
+When a javascript file is used as a module, the browser treats it differently from a normal script file. each module has its own scope, which means one file's variable do not automatically affect other files.
+
+Modules use import export statements to communicate.
+
+When the browser sees an import statement it loads the required file before running the code and it creates a connection between files which is called dependency.
+
+Example:
+
+main.js
+  |
+utils.js
+  |
+math.js
+
+5) Why ES modules are important?
 
 Es modules provide many advantages:
 a) Reuseability 
@@ -76,10 +91,13 @@ b) Maintainability
 c) Better code organization 
 d) Native browser support
 
+Another important benefit of ES modules is better performance. as modules are separated into smaller files, developers can update or modify specific parts of an application without affecting the entire code.
+
+
 `<script type="module" src="main.js"></script>`
 
 
-5) What is Vite?
+6) What is Vite?
 
 Vite is a morden frontend development tool created by Evan you.
 Vite is used for building modern web applications quickly.
@@ -92,7 +110,9 @@ Features of Vite:
 
 Tradtional tools combine all Javascript before running the project but vite uses Native ES modules which makes development much faster.
 
-6) How Vite uses ES modules?
+Vite solves this problem by using native ES modules in the browser.
+
+7) How Vite uses ES modules?
 
 Instead of combining everything first vite,
 
@@ -109,8 +129,9 @@ Workflow in Vite
 - Browser loads modules individually
 - Changes update instantly 
 
+In a vite project, each javascript file is treated as an ES module. when the browser loads the main file it automatically loads any imported modules. vite transforms and serves these modules on demand.
 
-7) Creating Vite project
+8) Creating Vite project
 ```
 //Check installation:
 node -v
@@ -125,7 +146,7 @@ npm install
 npm run dev
 ```
 
-8) Example Project Using ES Modules in Vite
+9) Example Project Using ES Modules in Vite
 Project structure:
 ```
 project
@@ -150,14 +171,20 @@ math.js exports a function
 main.js imports the function
 Vite loads modules quickly using ES Modules
 
-9) Advantages of using ES modules with Vite
+10) Hot Module Replacement
+
+Vite provides a feature called Hot module replaacment. this feature allows developers to see changes immeddiately without refreshing the entire webpage.
+
+When a file is edited, vite detects the change and updates only the affcted module in the browser. this reduces development time. 
+
+11) Advantages of using ES modules with Vite
 
 - Fast development 
 - Efficient updates
 - Modern javascript support 
 - Easy project structure
 
-10) Conclusion
+12) Conclusion
 
 ES modules are the modern way  of organizing js code. It allows developers to divide applications into  smaller reusable components using import and export statements.
 
