@@ -23,17 +23,17 @@ They allow developers to:
 
 example: 
 
-  ``//creating file named math.js
-  export function add(a, b) {
-  return a + b;
-}
+`  //creating file named math.js`
+  `export function add(a, b) {`
+  `return a + b;`
+`}`
 
-import { add } from './math.js';
+`import { add } from './math.js';`
 
-console.log(add(2,3));
+`console.log(add(2,3));`
 
-//export makes the function available to other files
-import allows another file to use that function``
+`//export makes the function available to other files`
+`import allows another file to use that function`
 
 
 
