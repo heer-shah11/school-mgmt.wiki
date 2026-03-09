@@ -23,7 +23,7 @@ They allow developers to:
 
 example: 
   ``//creating file named math.js``
-`export function add(a, b) {
+``export function add(a, b) {
   return a + b;
 }
 
@@ -32,7 +32,7 @@ import { add } from './math.js';
 console.log(add(2,3));
 
 //export makes the function available to other files
-import allows another file to use that function`
+import allows another file to use that function``
 
 
 
