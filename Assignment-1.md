@@ -1,17 +1,17 @@
 Assignment1: Write a tutorial on ES modules and how it is connected with vit framework.
 
-****1) Introduction: ****
+1) Introduction: 
 
-Modern web applications are becoming larger and complex and more complex. in early JavaScript development, all code was written in a single file or multiple script tags, which made projects difficult to manage and maintain. 
+Modern web applications are becoming larger and more complex. in early JavaScript development, all code was written in a single file or multiple script tags, which made projects difficult to manage and maintain. 
 
 To solve this problem, JavaScript introduced modules, which allow developers to split code into smaller, reusable parts. 
 
-To modern module system in JavaScript is called ES Modules (ECMAScript Modules). These modules allow developers to export and import functionality between files. 
+The modern module system in JavaScript is called ES Modules (ECMAScript Modules). These modules allow developers to export and import functionality between files. 
 
 Modern development tools such as Vite use ES Modules to create faster and more efficient development environments. 
 
 
-2) what are ES Modules? 
+2) What are ES Modules? 
 
 ES Modules (ESM) are the standard module system in JavaScript introduced in ES6 (ECMAScript 2015)
 
@@ -69,9 +69,9 @@ import greet from './greet.js';
 ```
 4) How does ES modules work?
 
-When a javascript file is used as a module, the browser treats it differently from a normal script file. each module has its own scope, which means one file's variable do not automatically affect other files.
+When a javascript file is used as a module, the browser treats it differently from a normal script file. Each module has its own scope, which means one file's variable do not automatically affect other files.
 
-Modules use import export statements to communicate.
+Modules use import and export statements to communicate.
 
 When the browser sees an import statement it loads the required file before running the code and it creates a connection between files which is called dependency.
 
@@ -99,7 +99,7 @@ Another important benefit of ES modules is better performance. as modules are se
 
 6) What is Vite?
 
-Vite is a morden frontend development tool created by Evan you.
+Vite is a modern frontend development tool created by Evan you.
 Vite is used for building modern web applications quickly.
 
 Features of Vite:
@@ -108,19 +108,19 @@ Features of Vite:
 - Instant updates using Hot Module replacement 
 - Uses ES modules directly
 
-Tradtional tools combine all Javascript before running the project but vite uses Native ES modules which makes development much faster.
+Tradtional tools combine all Javascript before running the project but vite uses native ES modules which makes development much faster.
 
 Vite solves this problem by using native ES modules in the browser.
 
 7) How Vite uses ES modules?
 
-Instead of combining everything first vite,
+Instead of combining everything first Vite:
 
 - Serves javascrip files as ES modules
 - The browser loads only modules that are needed 
 - when a file changes only that module reloads
 
-this makes development extremely fast.
+This makes development extremely fast.
 
 Workflow in Vite
 
@@ -173,9 +173,9 @@ Vite loads modules quickly using ES Modules
 
 10) Hot Module Replacement
 
-Vite provides a feature called Hot module replaacment. this feature allows developers to see changes immeddiately without refreshing the entire webpage.
+Vite provides a feature called Hot Module replacement. this feature allows developers to see changes immediately without refreshing the entire webpage.
 
-When a file is edited, vite detects the change and updates only the affcted module in the browser. this reduces development time. 
+When a file is edited, vite detects the change and updates only the affected module in the browser. this reduces development time. 
 
 11) Advantages of using ES modules with Vite
 
