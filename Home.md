@@ -12,3 +12,4 @@ We also defined the relationships between tables, such as one teacher teaching m
 Along with database design, we planned and listed all functional modules for Student, Teacher, Subject, and Attendance. These modules include adding, updating, deleting, and viewing records. All the work done so far is documented clearly and uploaded to GitHub. This stage completes the database structure and functional planning of our DBMS project.
 
 
+
