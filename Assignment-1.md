@@ -76,13 +76,13 @@ Modules use import and export statements to communicate.
 When the browser sees an import statement it loads the required file before running the code and it creates a connection between files which is called dependency.
 
 Example:
-
+```
 main.js
-  |
+  ↓
 utils.js
-  |
+  ↓
 math.js
-
+```
 5) Why ES modules are important?
 
 Es modules provide many advantages:
