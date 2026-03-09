@@ -76,6 +76,17 @@ Workflow in Vite
 
 9) Advantages of using ES modules with Vite
 
+- Fast development 
+- Efficient updates
+- Modern javascript support 
+- Easy project structure
+
+10) Conclusion
+
+ES modules are the modern way  of organizing js code. It allows developers to divide applications into  smaller reusable components using import and export statements.
+
+The Vite framework makes powerful use of ES modules by serving them directly to the browser instead of combining them first. this makes the development faster. because of its simplicity and performance, Vite has become one of the most popular tools for modern web development.
+
 
 
 
