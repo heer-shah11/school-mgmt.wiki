@@ -1,6 +1,6 @@
 Assignment1: Write a tutorial on ES modules and how it is connected with vit framework.
 
-**1) Introduction: **
+****1) Introduction: ****
 
 Modern web applications are becoming larger and complex and more complex. in early JavaScript development, all code was written in a single file or multiple script tags, which made projects difficult to manage and maintain. 
 
@@ -21,7 +21,9 @@ They allow developers to:
   * Reuse code across different files
   * Make large applications easier to manage
 
-
+``export function add(a, b) {
+  return a + b;
+}``
    
 
 
