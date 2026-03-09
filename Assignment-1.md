@@ -21,9 +21,9 @@ They allow developers to:
   * Reuse code across different files
   * Make large applications easier to manage
 
-Each file acts as a module. 
 
-  '''project
+   
+
 
   
 
