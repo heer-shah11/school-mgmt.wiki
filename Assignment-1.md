@@ -22,15 +22,15 @@ They allow developers to:
   * Make large applications easier to manage
 
 example: 
-  //creating file named math.js
+  `//creating file named math.js`
 ``export function add(a, b) {
   return a + b;
 }``
-   //export makes the function available to other files
-   //import allows another file to use that function
-`import { add } from './math.js';
+   `//export makes the function available to other files`
+   `//import allows another file to use that function`
+``import { add } from './math.js';`
 
-console.log(add(2,3));`
+`console.log(add(2,3));``
 
 
 
