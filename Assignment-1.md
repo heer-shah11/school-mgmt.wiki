@@ -22,8 +22,8 @@ They allow developers to:
   * Make large applications easier to manage
 
 example: 
-
-`  //creating file named math.js`
+```
+`  //creating file named math.js` 
   `export function add(a, b) {`
   `return a + b;`
 `}`
@@ -34,7 +34,7 @@ example:
 
 `//export makes the function available to other files`
 `import allows another file to use that function`
-
+```
 
 
 
@@ -47,8 +47,26 @@ There are two types of exports in Es modules.
 a) Named export
 b) Default export
 
+```
+`Multiple values can be exported.`
+`export const pi = 3.14;`
 
+`export function multiply(a, b) {`
+  `return a * b;`
+`}`
+`Importing the values:`
+`import { pi, multiply } from './math.js';`
 
+```
+```
+Only one default export is allowed in a file.
+export default function greet() {
+  console.log("Hello World");
+}
+Importing default export:
+import greet from './greet.js';
+
+```
 
 4) Why ES modules are important?
 
@@ -58,6 +76,7 @@ b) Maintainability
 c) Better code organization 
 d) Native browser support
 
+`<script type="module" src="main.js"></script>`
 
 
 5) What is Vite?
@@ -89,6 +108,47 @@ Workflow in Vite
 - Vite serves files using native ES module imports
 - Browser loads modules individually
 - Changes update instantly 
+
+
+7) Creating Vite project
+```
+//Check installation:
+node -v
+//Step 2 Create a Vite Project
+//Run the following command:
+npm create vite@latest my-project
+//Enter the project folder:
+cd my-project
+//Install dependencies:
+npm install
+//Start development server:
+npm run dev
+```
+
+8) Example Project Using ES Modules in Vite
+Project structure:
+```
+project
+│
+├── index.html
+├── main.js
+└── math.js
+math.js
+export function add(a, b) {
+  return a + b;
+}
+main.js
+import { add } from './math.js';
+
+console.log(add(5,10));
+index.html
+<script type="module" src="/main.js"></script>
+
+```
+Here:
+math.js exports a function
+main.js imports the function
+Vite loads modules quickly using ES Modules
 
 9) Advantages of using ES modules with Vite
 
