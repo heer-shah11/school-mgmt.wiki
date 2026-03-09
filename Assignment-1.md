@@ -21,10 +21,18 @@ They allow developers to:
   * Reuse code across different files
   * Make large applications easier to manage
 
+example: 
+  //creating file named math.js
 ``export function add(a, b) {
   return a + b;
 }``
-   
+   //export makes the function available to other files
+   //import allows another file to use that function
+`import { add } from './math.js';
+
+console.log(add(2,3));`
+
+
 
 
 3) Types of export in ES modules
