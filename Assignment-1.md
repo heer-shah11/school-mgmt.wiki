@@ -91,7 +91,7 @@ b) Maintainability
 c) Better code organization 
 d) Native browser support
 
-Another important benefit of ES modules is better performance. as modules are separated into smaller files, developers can update or modify specific parts of an application without affecting the entire code.
+Another important benefit of ES modules is better performance. As modules are separated into smaller files, developers can update or modify specific parts of an application without affecting the entire code.
 
 
 `<script type="module" src="main.js"></script>`
