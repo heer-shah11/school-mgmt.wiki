@@ -25,13 +25,10 @@ Now, our backend and frontend are connected and the system is working for basic 
 
 Current Status:
 
-Database is ready
-
-Backend is working
-
-Frontend is connected
-
-Project is organized properly
+1.  Database is ready
+2.  Backend is working
+3.  Frontend is connected
+4.  Project is organized properly
 
 
 
