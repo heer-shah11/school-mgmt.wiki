@@ -17,12 +17,12 @@ API Endpoints and installation guide for School management system.
 - DELETE /api/teachers/:id = Delete teacher
 
 *Subject APIs*
--POST /api/subjects = Add subject
--GET /api/subjects = Get all subjects
--GET /api/subjects/:id = Get subject by ID
--PUT /api/subjects/:id = Update subject
--DELETE /api/subjects/:id = Delete subject
-=PUT /api/subjects/:id/assign-teacher = Assign teacher to subject
+- POST /api/subjects = Add subject
+- GET /api/subjects = Get all subjects
+- GET /api/subjects/:id = Get subject by ID
+- PUT /api/subjects/:id = Update subject
+- DELETE /api/subjects/:id = Delete subject
+- PUT /api/subjects/:id/assign-teacher = Assign teacher to subject
 
 *Attendance APIs*
 - POST /api/attendance = Mark attendance
