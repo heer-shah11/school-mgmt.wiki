@@ -1,6 +1,6 @@
 API Endpoints and installation guide for School management system.
 
-## API Endpoints:
+*API Endpoints:*
 
 *Student APIs*
 - POST/api/student = Add student
@@ -30,3 +30,5 @@ API Endpoints and installation guide for School management system.
 - GET /api/attendance/student/:student_id = View by student
 - GET /api/attendance/subject/:subject_id = View by subject
 - PUT /api/attendance/:id = Update attendance
+
+*Installation Guide:*
