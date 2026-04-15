@@ -21,14 +21,15 @@ We also organized our project properly by using different folders like frontend,
 
 We updated files like README.md and .gitignore and regularly uploaded our work on GitHub.
 
-Now, our backend and frontend are connected and the system is working for basic operations.
+Now, our backend and frontend are connected, and the system is working for basic operations.
 
-Current Status:
+Current Status: 
 
 1.  Database is ready
 2.  Backend is working
 3.  Frontend is connected
-4.  Project is organized properly
+4.  Project is well organized
+
 
 
 
