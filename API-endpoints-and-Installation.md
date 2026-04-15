@@ -1,0 +1,1 @@
+API Endpoints and installation guide for School management system.
