@@ -32,3 +32,34 @@ API Endpoints and installation guide for School management system.
 - PUT /api/attendance/:id = Update attendance
 
 *Installation Guide:*
+
+*Follow the steps below to set up and run the school managment systen on your system.*
+
+- Step 1: Clone the repository
+
+      git clone https://github.com/heer-shah11/school-mgmt.git
+      cd school-mgmt 
+
+- Step 2: Setup Database (MariaDB)
+   - Open MariaDB terminal or any SQL client
+   - Create a new database
+ 
+   CREATE DATABASE school_db;
+   USE school_db;
+
+- Step 3: Create required tables
+  - Execute the SQL scripts provided in the project
+  - This will create:
+     - Student
+     - Teacher
+     - Subject
+     - Attendance
+
+- Step 4: Run the application
+    - Open the project folder in IntelliJ IDEA
+    - Locate index.html
+    - Run in it your browser
+
+- Step 5: Verify the setup
+    - Add sample data(student/teacher)
+    - Check if records are stored correctly in the database 
