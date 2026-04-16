@@ -1,13 +1,26 @@
-## System Architecture
+*System Architecture*
 
-The system follows a three-layer architecture:
+The system follows a three-layer architecture for school management system:
 
 - **Presentation Layer** 
-— Vite-powered frontend (HTML, CSS, JS) that renders the UI and communicates with the backend via HTTP requests.
+- Vite-powered frontend (HTML, CSS, JS) that renders the UI and communicates with the backend via HTTP requests.
+- Display the user interface
+- Take user input 
+- Show data ( student list, attendance records)
 
 - **Application Layer**
- — Node.js + Express.js backend that handles API routes,  runs business logic, and executes SQL queries.
+- This layer handles the ineterection between frontend and database.
+- Process user ineteraction 
+- Perform crud operation logic
+- Connects frontend with database
  
-- **Data Layer** — MariaDB relational database that stores product/order records, maintains entity relationships, and enforces data integrity through keys and constraints.
+- **Data Layer** 
+- MariaDB is used as the relational database. 
+- Stores student, teacher, subject and attendance data
+- Maintains relationship between tables
+- Ensures data intrigity using primary and foreign keys
 
-**Request flow:** `User → Frontend → HTTP → Express API → SQL → MariaDB`
+**Architecture flow:** `User → Frontend → Application → Logic → Database`
+
+- The user ineteracts with the frontened interface. 
+- The frontend processes input and sends it to the application logic, which interacts with the MariaDB database to store and retrieve data.
